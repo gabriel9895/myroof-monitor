@@ -214,6 +214,13 @@
       "status": "Under option",
       "rent": 1357,
       "city": "EINDHOVEN"
+    },
+    "machinekamerplein-32-043": {
+      "first_seen": "2026-12-08T17:10:58+00:00",
+      "notified": false,
+      "status": "Under option",
+      "rent": 1545,
+      "city": "EINDHOVEN"
     }
   },
   "last_error_alert": 0
