@@ -1,0 +1,191 @@
+{
+  "listings": {
+    "machinekamerplein-32-121": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Available",
+      "rent": 1924,
+      "city": "EINDHOVEN"
+    },
+    "philitelaan-67-118": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Available",
+      "rent": 1164,
+      "city": "EINDHOVEN"
+    },
+    "philitelaan-67-185": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Available",
+      "rent": 1150,
+      "city": "EINDHOVEN"
+    },
+    "machinekamerplein-32-072": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Available",
+      "rent": 1795,
+      "city": "EINDHOVEN"
+    },
+    "bodestraat-305": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Available",
+      "rent": 1829,
+      "city": "ALMERE"
+    },
+    "brede-hilledijk-146-l": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": true,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Available",
+      "rent": 1550,
+      "city": "ROTTERDAM",
+      "notified_at": "2026-12-08T12:12:43+00:00"
+    },
+    "brede-hilledijk-124-j": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": true,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Available",
+      "rent": 1051,
+      "city": "ROTTERDAM",
+      "notified_at": "2026-12-08T12:12:43+00:00"
+    },
+    "machinekamerplein-32-124": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Available",
+      "rent": 1695,
+      "city": "EINDHOVEN"
+    },
+    "machinekamerplein-32-255": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Available",
+      "rent": 1645,
+      "city": "EINDHOVEN"
+    },
+    "machinekamerplein-32-301": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Available",
+      "rent": 1599,
+      "city": "EINDHOVEN"
+    },
+    "westzeedijk-501-h": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Available",
+      "rent": 2319,
+      "city": "ROTTERDAM"
+    },
+    "philitelaan-67-199": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Available",
+      "rent": 1936,
+      "city": "EINDHOVEN"
+    },
+    "bodestraat-369": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Available",
+      "rent": 1958,
+      "city": "ALMERE"
+    },
+    "machinekamerplein-32-231": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Available",
+      "rent": 1795,
+      "city": "EINDHOVEN"
+    },
+    "machinekamerplein-32-211": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Available",
+      "rent": 1795,
+      "city": "EINDHOVEN"
+    },
+    "machinekamerplein-32-325": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Available",
+      "rent": 2650,
+      "city": "EINDHOVEN"
+    },
+    "bodestraat-339": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Under option",
+      "rent": 1881,
+      "city": "ALMERE"
+    },
+    "panamalaan-179": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Under option",
+      "rent": 1354,
+      "city": "AMSTERDAM"
+    },
+    "spaklerweg-14-f-4": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Under option",
+      "rent": 1342,
+      "city": "AMSTERDAM"
+    },
+    "schipluidenlaan-638": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Under option",
+      "rent": 1065,
+      "city": "AMSTERDAM"
+    },
+    "duboisdomein-50-b05": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Under option",
+      "rent": 517,
+      "city": "MAASTRICHT"
+    },
+    "brede-hilledijk-102-r": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Under option",
+      "rent": 1550,
+      "city": "ROTTERDAM"
+    },
+    "philitelaan-67-30": {
+      "first_seen": "2026-12-08T12:12:43+00:00",
+      "notified": false,
+      "last_seen": "2026-12-08T12:12:43+00:00",
+      "status": "Under option",
+      "rent": 1037,
+      "city": "EINDHOVEN"
+    }
+  },
+  "last_error_alert": 0
+}
