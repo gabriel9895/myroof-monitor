@@ -12,7 +12,7 @@
       "first_seen": "2026-12-08T12:12:43+00:00",
       "notified": false,
       "last_seen": "2026-12-08T12:12:43+00:00",
-      "status": "Available",
+      "status": "Under option",
       "rent": 1164,
       "city": "EINDHOVEN"
     },
@@ -184,6 +184,35 @@
       "last_seen": "2026-12-08T12:12:43+00:00",
       "status": "Under option",
       "rent": 1037,
+      "city": "EINDHOVEN"
+    },
+    "heiman-dullaertplein-156": {
+      "first_seen": "2026-12-08T13:21:57+00:00",
+      "notified": true,
+      "status": "Available",
+      "rent": 1514,
+      "city": "ROTTERDAM",
+      "notified_at": "2026-12-08T13:21:57+00:00"
+    },
+    "schipluidenlaan-634": {
+      "first_seen": "2026-12-08T13:21:57+00:00",
+      "notified": false,
+      "status": "Under option",
+      "rent": 1093,
+      "city": "AMSTERDAM"
+    },
+    "schipluidenlaan-690": {
+      "first_seen": "2026-12-08T13:21:57+00:00",
+      "notified": false,
+      "status": "Under option",
+      "rent": 1079,
+      "city": "AMSTERDAM"
+    },
+    "machinekamerplein-32-256": {
+      "first_seen": "2026-12-08T13:21:57+00:00",
+      "notified": false,
+      "status": "Under option",
+      "rent": 1357,
       "city": "EINDHOVEN"
     }
   },
