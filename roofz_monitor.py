@@ -38,7 +38,7 @@ from pathlib import Path
 # ---------------------------------------------------------------------------
 # Filters - edit here or override with environment variables
 # ---------------------------------------------------------------------------
-MAX_RENT = int(os.getenv("ROOFZ_MAX_RENT", "1500"))              # EUR per month, inclusive
+MAX_RENT = int(os.getenv("ROOFZ_MAX_RENT", "1600"))              # EUR per month, inclusive
 EXCLUDE_CITIES = {c.strip().upper() for c in
                   os.getenv("ROOFZ_EXCLUDE_CITIES", "MAASTRICHT,EINDHOVEN").split(",") if c.strip()}
 # Empty = all cities allowed. e.g. "AMSTERDAM,AMSTELVEEN,DIEMEN"
