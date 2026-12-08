@@ -1,0 +1,45 @@
+name: myroof-monitor
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: roofz-monitor
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Check Roofz
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ROOFZ_MAX_RENT: "1600"
+          ROOFZ_EXCLUDE_CITIES: "MAASTRICHT,EINDHOVEN"
+        run: python roofz_monitor.py -v
+
+      - name: Persist seen.json
+        run: |
+          git config user.name "roofz-bot"
+          git config user.email "roofz-bot@users.noreply.github.com"
+          git add -f seen.json
+          git diff --cached --quiet || (git commit -m "update seen.json" && git push)
