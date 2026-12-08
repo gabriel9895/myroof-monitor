@@ -38,7 +38,7 @@ from pathlib import Path
 # ---------------------------------------------------------------------------
 # Filters - edit here or override with environment variables
 # ---------------------------------------------------------------------------
-MAX_RENT = int(os.getenv("ROOFZ_MAX_RENT", "1600"))              # EUR per month, inclusive
+MAX_RENT = int(os.getenv("ROOFZ_MAX_RENT", "1500"))              # EUR per month, inclusive
 EXCLUDE_CITIES = {c.strip().upper() for c in
                   os.getenv("ROOFZ_EXCLUDE_CITIES", "MAASTRICHT,EINDHOVEN").split(",") if c.strip()}
 # Empty = all cities allowed. e.g. "AMSTERDAM,AMSTELVEEN,DIEMEN"
@@ -384,7 +384,7 @@ def run_once(args) -> int:
         rec = known.get(l.slug)
         if rec is None:
             rec = known[l.slug] = {"first_seen": now, "notified": False}
-        rec.update(last_seen=now, status=l.status, rent=l.rent, city=l.city)
+        rec.update(status=l.status, rent=l.rent, city=l.city)  # no timestamp: keeps seen.json stable so git only commits real changes
         # notify once per listing, the first time it matches (incl. when an
         # "Under option" listing becomes "Available" again, or price drops)
         if ok and not rec["notified"]:
