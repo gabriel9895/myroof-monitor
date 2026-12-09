@@ -235,6 +235,13 @@
       "status": "Under option",
       "rent": 994,
       "city": "AMSTERDAM"
+    },
+    "brede-hilledijk-150-d": {
+      "first_seen": "2026-12-09T11:10:56+00:00",
+      "notified": false,
+      "status": "Under option",
+      "rent": 1339,
+      "city": "ROTTERDAM"
     }
   },
   "last_error_alert": 0
