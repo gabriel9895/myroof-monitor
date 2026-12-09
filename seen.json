@@ -249,6 +249,14 @@
       "status": "Under option",
       "rent": 1354,
       "city": "AMSTERDAM"
+    },
+    "brede-hilledijk-168-j": {
+      "first_seen": "2026-12-09T14:10:53+00:00",
+      "notified": true,
+      "status": "Available",
+      "rent": 1567,
+      "city": "ROTTERDAM",
+      "notified_at": "2026-12-09T14:10:53+00:00"
     }
   },
   "last_error_alert": 0
