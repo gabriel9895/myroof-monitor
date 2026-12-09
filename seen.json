@@ -70,7 +70,7 @@
       "first_seen": "2026-12-08T12:12:43+00:00",
       "notified": false,
       "last_seen": "2026-12-08T12:12:43+00:00",
-      "status": "Available",
+      "status": "Under option",
       "rent": 1645,
       "city": "EINDHOVEN"
     },
@@ -257,6 +257,13 @@
       "rent": 1567,
       "city": "ROTTERDAM",
       "notified_at": "2026-12-09T14:10:53+00:00"
+    },
+    "philitelaan-67-46": {
+      "first_seen": "2026-12-09T16:13:29+00:00",
+      "notified": false,
+      "status": "Available",
+      "rent": 1037,
+      "city": "EINDHOVEN"
     }
   },
   "last_error_alert": 0
