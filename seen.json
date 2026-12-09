@@ -242,6 +242,13 @@
       "status": "Under option",
       "rent": 1339,
       "city": "ROTTERDAM"
+    },
+    "panamalaan-341": {
+      "first_seen": "2026-12-09T12:11:44+00:00",
+      "notified": false,
+      "status": "Under option",
+      "rent": 1354,
+      "city": "AMSTERDAM"
     }
   },
   "last_error_alert": 0
