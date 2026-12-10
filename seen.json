@@ -172,11 +172,12 @@
     },
     "brede-hilledijk-102-r": {
       "first_seen": "2026-12-08T12:12:43+00:00",
-      "notified": false,
+      "notified": true,
       "last_seen": "2026-12-08T12:12:43+00:00",
-      "status": "Under option",
+      "status": "Available",
       "rent": 1550,
-      "city": "ROTTERDAM"
+      "city": "ROTTERDAM",
+      "notified_at": "2026-12-10T13:11:01+00:00"
     },
     "philitelaan-67-30": {
       "first_seen": "2026-12-08T12:12:43+00:00",
@@ -271,6 +272,14 @@
       "status": "Available",
       "rent": 1645,
       "city": "EINDHOVEN"
+    },
+    "brede-hilledijk-156-d": {
+      "first_seen": "2026-12-10T13:11:01+00:00",
+      "notified": true,
+      "status": "Available",
+      "rent": 1550,
+      "city": "ROTTERDAM",
+      "notified_at": "2026-12-10T13:11:01+00:00"
     }
   },
   "last_error_alert": 0
