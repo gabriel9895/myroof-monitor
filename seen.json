@@ -211,7 +211,7 @@
     "machinekamerplein-32-256": {
       "first_seen": "2026-12-08T13:21:57+00:00",
       "notified": false,
-      "status": "Under option",
+      "status": "Available",
       "rent": 1357,
       "city": "EINDHOVEN"
     },
@@ -263,6 +263,13 @@
       "notified": false,
       "status": "Under option",
       "rent": 1037,
+      "city": "EINDHOVEN"
+    },
+    "machinekamerplein-32-285": {
+      "first_seen": "2026-12-10T09:11:01+00:00",
+      "notified": false,
+      "status": "Available",
+      "rent": 1645,
       "city": "EINDHOVEN"
     }
   },
