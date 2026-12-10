@@ -280,6 +280,13 @@
       "rent": 1550,
       "city": "ROTTERDAM",
       "notified_at": "2026-12-10T13:11:01+00:00"
+    },
+    "duboisdomein-50-a41": {
+      "first_seen": "2026-12-10T15:11:04+00:00",
+      "notified": false,
+      "status": "Available",
+      "rent": 517,
+      "city": "MAASTRICHT"
     }
   },
   "last_error_alert": 0
