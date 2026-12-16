@@ -346,6 +346,21 @@
       "status": "Available",
       "rent": 517,
       "city": "MAASTRICHT"
+    },
+    "nieuwe-osdorpergracht-390-u": {
+      "first_seen": "2026-12-16T14:11:27+00:00",
+      "notified": true,
+      "status": "Available",
+      "rent": 1178,
+      "city": "AMSTERDAM",
+      "notified_at": "2026-12-16T14:11:27+00:00"
+    },
+    "machinekamerplein-32-161": {
+      "first_seen": "2026-12-16T14:11:27+00:00",
+      "notified": false,
+      "status": "Available",
+      "rent": 1895,
+      "city": "EINDHOVEN"
     }
   },
   "last_error_alert": 0
