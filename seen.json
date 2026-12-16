@@ -284,7 +284,7 @@
     "duboisdomein-50-a41": {
       "first_seen": "2026-12-10T15:11:04+00:00",
       "notified": false,
-      "status": "Under option",
+      "status": "Available",
       "rent": 517,
       "city": "MAASTRICHT"
     },
@@ -318,6 +318,34 @@
       "rent": 1514,
       "city": "AMSTERDAM",
       "notified_at": "2026-12-15T16:10:59+00:00"
+    },
+    "duboisdomein-50-d103": {
+      "first_seen": "2026-12-16T12:11:01+00:00",
+      "notified": false,
+      "status": "Available",
+      "rent": 517,
+      "city": "MAASTRICHT"
+    },
+    "duboisdomein-50-a63": {
+      "first_seen": "2026-12-16T12:11:01+00:00",
+      "notified": false,
+      "status": "Available",
+      "rent": 517,
+      "city": "MAASTRICHT"
+    },
+    "duboisdomein-50-b31": {
+      "first_seen": "2026-12-16T12:11:01+00:00",
+      "notified": false,
+      "status": "Available",
+      "rent": 517,
+      "city": "MAASTRICHT"
+    },
+    "duboisdomein-50-c02": {
+      "first_seen": "2026-12-16T12:11:01+00:00",
+      "notified": false,
+      "status": "Available",
+      "rent": 517,
+      "city": "MAASTRICHT"
     }
   },
   "last_error_alert": 0
