@@ -276,7 +276,7 @@
     "brede-hilledijk-156-d": {
       "first_seen": "2026-12-10T13:11:01+00:00",
       "notified": true,
-      "status": "Available",
+      "status": "Under option",
       "rent": 1550,
       "city": "ROTTERDAM",
       "notified_at": "2026-12-10T13:11:01+00:00"
@@ -329,7 +329,7 @@
     "duboisdomein-50-a63": {
       "first_seen": "2026-12-16T12:11:01+00:00",
       "notified": false,
-      "status": "Available",
+      "status": "Under option",
       "rent": 517,
       "city": "MAASTRICHT"
     },
