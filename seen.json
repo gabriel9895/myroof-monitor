@@ -391,6 +391,13 @@
       "status": "Available",
       "rent": 517,
       "city": "MAASTRICHT"
+    },
+    "bodestraat-239": {
+      "first_seen": "2026-12-18T17:11:08+00:00",
+      "notified": false,
+      "status": "Available",
+      "rent": 1856,
+      "city": "ALMERE"
     }
   },
   "last_error_alert": 0
