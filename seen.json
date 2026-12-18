@@ -254,7 +254,7 @@
     "brede-hilledijk-168-j": {
       "first_seen": "2026-12-09T14:10:53+00:00",
       "notified": true,
-      "status": "Available",
+      "status": "Under option",
       "rent": 1567,
       "city": "ROTTERDAM",
       "notified_at": "2026-12-09T14:10:53+00:00"
@@ -299,7 +299,7 @@
     "brede-hilledijk-154-k": {
       "first_seen": "2026-12-14T14:10:57+00:00",
       "notified": true,
-      "status": "Available",
+      "status": "Under option",
       "rent": 1550,
       "city": "ROTTERDAM",
       "notified_at": "2026-12-14T14:10:57+00:00"
@@ -369,6 +369,28 @@
       "rent": 1171,
       "city": "AMSTERDAM",
       "notified_at": "2026-12-17T11:11:36+00:00"
+    },
+    "duboisdomein-50-d29": {
+      "first_seen": "2026-12-18T11:10:52+00:00",
+      "notified": false,
+      "status": "Available",
+      "rent": 517,
+      "city": "MAASTRICHT"
+    },
+    "nieuwe-osdorpergracht-406-d": {
+      "first_seen": "2026-12-18T11:10:52+00:00",
+      "notified": true,
+      "status": "Available",
+      "rent": 959,
+      "city": "AMSTERDAM",
+      "notified_at": "2026-12-18T11:10:52+00:00"
+    },
+    "duboisdomein-50-b51": {
+      "first_seen": "2026-12-18T11:10:52+00:00",
+      "notified": false,
+      "status": "Available",
+      "rent": 517,
+      "city": "MAASTRICHT"
     }
   },
   "last_error_alert": 0
