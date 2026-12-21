@@ -413,6 +413,22 @@
       "rent": 1497,
       "city": "AMSTERDAM",
       "notified_at": "2026-12-21T12:11:03+00:00"
+    },
+    "bodestraat-445": {
+      "first_seen": "2026-12-21T14:11:09+00:00",
+      "notified": true,
+      "status": "Available",
+      "rent": 1114,
+      "city": "ALMERE",
+      "notified_at": "2026-12-21T14:11:09+00:00"
+    },
+    "spaklerweg-14-f-7": {
+      "first_seen": "2026-12-21T14:11:09+00:00",
+      "notified": true,
+      "status": "Available",
+      "rent": 1342,
+      "city": "AMSTERDAM",
+      "notified_at": "2026-12-21T14:11:09+00:00"
     }
   },
   "last_error_alert": 0
