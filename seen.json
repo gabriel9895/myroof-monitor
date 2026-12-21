@@ -429,6 +429,20 @@
       "rent": 1342,
       "city": "AMSTERDAM",
       "notified_at": "2026-12-21T14:11:09+00:00"
+    },
+    "bodestraat-221": {
+      "first_seen": "2026-12-21T15:11:01+00:00",
+      "notified": false,
+      "status": "Available",
+      "rent": 1681,
+      "city": "ALMERE"
+    },
+    "bodestraat-263": {
+      "first_seen": "2026-12-21T15:11:01+00:00",
+      "notified": false,
+      "status": "Available",
+      "rent": 1856,
+      "city": "ALMERE"
     }
   },
   "last_error_alert": 0
