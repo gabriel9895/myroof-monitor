@@ -443,6 +443,13 @@
       "status": "Available",
       "rent": 1856,
       "city": "ALMERE"
+    },
+    "duboisdomein-50-e44": {
+      "first_seen": "2026-12-24T10:11:04+00:00",
+      "notified": false,
+      "status": "Available",
+      "rent": 517,
+      "city": "MAASTRICHT"
     }
   },
   "last_error_alert": 0
