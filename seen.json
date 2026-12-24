@@ -255,7 +255,7 @@
       "first_seen": "2026-12-09T14:10:53+00:00",
       "notified": true,
       "status": "Available",
-      "rent": 1567,
+      "rent": 1550,
       "city": "ROTTERDAM",
       "notified_at": "2026-12-09T14:10:53+00:00"
     },
@@ -450,6 +450,14 @@
       "status": "Available",
       "rent": 517,
       "city": "MAASTRICHT"
+    },
+    "panamalaan-259": {
+      "first_seen": "2026-12-24T11:10:59+00:00",
+      "notified": true,
+      "status": "Available",
+      "rent": 1354,
+      "city": "AMSTERDAM",
+      "notified_at": "2026-12-24T11:10:59+00:00"
     }
   },
   "last_error_alert": 0
