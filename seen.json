@@ -299,7 +299,7 @@
     "brede-hilledijk-154-k": {
       "first_seen": "2026-12-14T14:10:57+00:00",
       "notified": true,
-      "status": "Available",
+      "status": "Under option",
       "rent": 1550,
       "city": "ROTTERDAM",
       "notified_at": "2026-12-14T14:10:57+00:00"
@@ -314,7 +314,7 @@
     "jan-van-galenstraat-514": {
       "first_seen": "2026-12-15T16:10:59+00:00",
       "notified": true,
-      "status": "Under option",
+      "status": "Available",
       "rent": 1514,
       "city": "AMSTERDAM",
       "notified_at": "2026-12-15T16:10:59+00:00"
@@ -447,7 +447,7 @@
     "duboisdomein-50-e44": {
       "first_seen": "2026-12-24T10:11:04+00:00",
       "notified": false,
-      "status": "Available",
+      "status": "Under option",
       "rent": 517,
       "city": "MAASTRICHT"
     },
