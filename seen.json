@@ -458,6 +458,13 @@
       "rent": 1354,
       "city": "AMSTERDAM",
       "notified_at": "2026-12-24T11:10:59+00:00"
+    },
+    "duboisdomein-50-b50": {
+      "first_seen": "2026-12-30T13:11:41+00:00",
+      "notified": false,
+      "status": "Available",
+      "rent": 517,
+      "city": "MAASTRICHT"
     }
   },
   "last_error_alert": 0
